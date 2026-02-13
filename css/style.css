@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: radial-gradient(circle at top, #2e041d, #050003);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(22px);
+  border-radius: 30px;
+  padding: 55px 45px;
+  text-align: center;
+  width: 92%;
+  max-width: 440px;
+  box-shadow: 0 0 40px rgba(255, 0, 120, 0.25);
+  animation: floatIn 1.2s ease;
+}
+
+.glow:hover {
+  box-shadow: 0 0 80px rgba(255, 0, 150, 0.8);
+  transform: translateY(-6px);
+}
+
+@keyframes floatIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.emoji {
+  font-size: 64px;
+  margin-bottom: 18px;
+}
+
+h1 {
+  color: #ffffff;
+  font-size: 26px;
+  margin-bottom: 35px;
+}
+
+.buttons {
+  position: relative;
+  height: 80px;
+}
+
+button {
+  padding: 14px 38px;
+  font-size: 17px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#yesBtn {
+  background: linear-gradient(135deg, #ff4d6d, #ff85a2);
+  color: white;
+}
+
+#yesBtn:hover {
+  box-shadow: 0 0 25px #ff4d6d;
+  transform: scale(1.12);
+}
+
+#noBtn {
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+  position: absolute;
+}
+
+.hint {
+  margin-top: 30px;
+  font-size: 14px;
+  color: rgba(255,255,255,0.7);
+}
+
+/* ================================= */
+/* 📱 PERFECT MOBILE FIX – INDEX */
+/* ================================= */
+
+@media (max-width: 768px) {
+
+  body {
+    padding: 24px;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 100%;
+    padding: 55px 30px;
+    border-radius: 30px;
+    box-shadow: 0 0 70px rgba(255, 0, 150, 0.35);
+  }
+
+  .emoji {
+    font-size: 68px;
+    margin-bottom: 25px;
+  }
+
+  h1 {
+    font-size: 24px;
+    line-height: 1.4;
+    margin-bottom: 32px;
+  }
+
+  .buttons {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+  }
+
+  button {
+    padding: 14px 26px;
+    font-size: 16px;
+  }
+
+  #noBtn {
+    position: relative;
+  }
+
+  .hint {
+    font-size: 14px;
+    margin-top: 26px;
+  }
+}
